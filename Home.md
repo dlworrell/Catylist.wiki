@@ -1,3 +1,31 @@
+<!-- repository-index:start -->
+## Repository delivery index
+
+Snapshot: 2026-10-25 (America/Los_Angeles). All 17 governed repositories now have a local execution board, purpose/phase Discussion and maintained Wiki. Each board has three bounded next-work slices and links to its existing issues. The phase is the first unresolved evidence gate; it is not a completion percentage. Thirteen repositories currently require Phase 2 engineering-foundation reconciliation; four require Phase 1 purpose/scope clarification.
+
+| Repository | Local issues | Wiki | Project log | Current gate |
+|---|---|---|---|---|
+| Catylist | [#14](https://github.com/dlworrell/Catylist/issues/14) | [Wiki](https://github.com/dlworrell/Catylist/wiki) | [Discussion](https://github.com/dlworrell/Catylist/discussions/44) | 2 / 5 |
+| AES | [#13](https://github.com/dlworrell/AES/issues/13) | [Wiki](https://github.com/dlworrell/AES/wiki) | [Discussion](https://github.com/dlworrell/AES/discussions/14) | 2 / 5 |
+| AEMS | [#40](https://github.com/dlworrell/AEMS/issues/40) | [Wiki](https://github.com/dlworrell/AEMS/wiki) | [Discussion](https://github.com/dlworrell/AEMS/discussions/41) | 2 / 5 |
+| P0 | [#15](https://github.com/dlworrell/P0/issues/15) | [Wiki](https://github.com/dlworrell/P0/wiki) | [Discussion](https://github.com/dlworrell/P0/discussions/16) | 1 / 5 |
+| repo_templates | [#13](https://github.com/dlworrell/repo_templates/issues/13) | [Wiki](https://github.com/dlworrell/repo_templates/wiki) | [Discussion](https://github.com/dlworrell/repo_templates/discussions/14) | 2 / 5 |
+| engineering-docs-toolkit | [#5](https://github.com/dlworrell/engineering-docs-toolkit/issues/5) | [Wiki](https://github.com/dlworrell/engineering-docs-toolkit/wiki) | [Discussion](https://github.com/dlworrell/engineering-docs-toolkit/discussions/6) | 2 / 5 |
+| EWT | [#4](https://github.com/dlworrell/EWT/issues/4) | [Wiki](https://github.com/dlworrell/EWT/wiki) | [Discussion](https://github.com/dlworrell/EWT/discussions/5) | 2 / 5 |
+| evo | [#38](https://github.com/dlworrell/evo/issues/38) | [Wiki](https://github.com/dlworrell/evo/wiki) | [Discussion](https://github.com/dlworrell/evo/discussions/131) | 2 / 5 |
+| atarix | [#65](https://github.com/dlworrell/atarix/issues/65) | [Wiki](https://github.com/dlworrell/atarix/wiki/Project-Management) | [Discussion](https://github.com/dlworrell/atarix/discussions/66) | 2 / 5 |
+| herkules-1934-english | [#8](https://github.com/dlworrell/herkules-1934-english/issues/8) | [Wiki](https://github.com/dlworrell/herkules-1934-english/wiki) | [Discussion](https://github.com/dlworrell/herkules-1934-english/discussions/9) | 2 / 5 |
+| JAG | [#2](https://github.com/dlworrell/JAG/issues/2) | [Wiki](https://github.com/dlworrell/JAG/wiki) | [Discussion](https://github.com/dlworrell/JAG/discussions/3) | 1 / 5 |
+| MayaUSD2017Bridge | Private — see repository | Private | Private | Local record |
+| code-noodling | [#75](https://github.com/dlworrell/code-noodling/issues/75) | [Wiki](https://github.com/dlworrell/code-noodling/wiki) | [Discussion](https://github.com/dlworrell/code-noodling/discussions/76) | 2 / 5 |
+| Just-a-Geek-LLC | [#2](https://github.com/dlworrell/Just-a-Geek-LLC/issues/2) | [Wiki](https://github.com/dlworrell/Just-a-Geek-LLC/wiki) | [Discussion](https://github.com/dlworrell/Just-a-Geek-LLC/discussions/3) | 1 / 5 |
+| openCUDA | [#44](https://github.com/dlworrell/openCUDA/issues/44) | [Wiki](https://github.com/dlworrell/openCUDA/wiki) | [Discussion](https://github.com/dlworrell/openCUDA/discussions/45) | 2 / 5 |
+| Rocket_demo | [#2](https://github.com/dlworrell/Rocket_demo/issues/2) | [Wiki](https://github.com/dlworrell/Rocket_demo/wiki) | [Discussion](https://github.com/dlworrell/Rocket_demo/discussions/3) | 1 / 5 |
+| audiblebooks | Private — see repository | Private | Private | Local record |
+
+Private repository details stay in their own access-controlled records. Existing specifications, ADRs, tests and release decisions retain their authority. Feature enablement and this planning index do not accept a Proposed ADR, qualify crypto or EVO pilots, or clear operational findings.
+<!-- repository-index:end -->
+
 Execution board: https://github.com/dlworrell/Catylist/issues/14
 
 Project log: https://github.com/dlworrell/Catylist/discussions/44
